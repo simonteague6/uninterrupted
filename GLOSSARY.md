@@ -19,3 +19,15 @@ _Avoid_: Delivery time, scheduled summary time
 **Digest**:
 The notification delivered at a Summary time containing the Held notifications collected since the previous Summary time.
 _Avoid_: Batch, recap, summary
+
+**Hold window**:
+The span between consecutive Summary times, during which notifications from Held apps are withheld.
+_Avoid_: Day window, collection period
+
+**Pass-through notification**:
+A notification never held regardless of its app — ongoing media, navigation, active calls, timers, and downloads.
+_Avoid_: Exempt notification, whitelisted notification
+
+**Deliver now**:
+Manual early delivery of all currently-Held notifications; the Hold window restarts from that moment.
+_Avoid_: Flush, early release
