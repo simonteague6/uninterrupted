@@ -17,7 +17,7 @@ The daily time the user schedules for batch delivery of Held notifications.
 _Avoid_: Delivery time, scheduled summary time
 
 **Digest**:
-The notification delivered at a Summary time containing the Held notifications collected since the previous Summary time.
+The notification stack delivered at a Summary time: one parent plus children covering the Held notifications collected since the previous Summary time.
 _Avoid_: Batch, recap, summary
 
 **Hold window**:
